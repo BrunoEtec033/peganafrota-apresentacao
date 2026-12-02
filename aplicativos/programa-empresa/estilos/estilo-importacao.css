@@ -1,0 +1,166 @@
+/* Ações de importação dentro das outras telas usam o mesmo peso das ações secundárias. */
+.btn-automation {
+  background: var(--pnf-superficie);
+  border-color: var(--pnf-borda-forte);
+  color: var(--pnf-texto);
+}
+.btn-automation:hover:not(:disabled) {
+  background: var(--pnf-superficie-alternativa);
+  border-color: var(--pnf-texto-suave);
+}
+
+.import-page {
+  display: grid;
+  gap: var(--pnf-espaco-4);
+  max-width: 62rem;
+  min-width: 0;
+}
+.import-page > .card {
+  display: grid;
+  gap: var(--pnf-espaco-3);
+  margin: 0;
+  min-width: 0;
+}
+.import-page > .card > :where(.card-head, p) {
+  margin: 0;
+}
+.import-model-field {
+  margin: 0;
+  width: min(100%, 22rem);
+}
+.import-model-field .select option {
+  background: var(--pnf-superficie);
+  color: var(--pnf-texto);
+}
+.import-modelo-pronto {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--pnf-espaco-2);
+  padding: var(--pnf-espaco-2) var(--pnf-espaco-3);
+  border: 1px solid var(--pnf-borda);
+  border-radius: var(--pnf-raio-medio);
+}
+.import-modelo-pronto p {
+  margin: 0;
+  font-weight: 650;
+}
+.import-instrucoes {
+  display: grid;
+  gap: var(--pnf-espaco-1);
+  margin: 0;
+  padding-inline-start: var(--pnf-espaco-5);
+  color: var(--pnf-texto-suave);
+}
+
+.import-drop {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--pnf-espaco-3);
+  padding: var(--pnf-espaco-4);
+  border: 1px dashed var(--pnf-borda-forte);
+  border-radius: var(--pnf-raio-grande);
+  background: var(--pnf-superficie-alternativa);
+}
+.import-drop.is-dragging {
+  border-color: var(--pnf-destaque);
+  background: var(--pnf-destaque-suave);
+}
+.import-drop-copy p {
+  margin: var(--pnf-espaco-1) 0 0;
+}
+
+.import-details {
+  min-width: 0;
+  border-top: 1px solid var(--pnf-borda);
+}
+.import-page > .card > .import-details:only-child {
+  border-top: 0;
+}
+.import-details > summary {
+  padding: var(--pnf-espaco-2) 0;
+  color: var(--pnf-texto);
+  font-weight: 650;
+  cursor: pointer;
+}
+.import-details > summary:focus-visible {
+  outline: 2px solid var(--pnf-destaque);
+  outline-offset: 2px;
+}
+.import-details-body {
+  display: grid;
+  gap: var(--pnf-espaco-3);
+  min-width: 0;
+  padding: var(--pnf-espaco-2) 0 0;
+}
+.import-details-body > :where(p, .table-wrap) {
+  margin: 0;
+}
+.import-details-body .textarea {
+  min-height: 84px;
+  resize: vertical;
+}
+.import-details-body .table-wrap {
+  max-height: 19rem;
+  overflow: auto;
+}
+.import-details-body th {
+  position: sticky;
+  top: 0;
+  background: var(--pnf-superficie-alternativa);
+}
+
+.import-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--pnf-espaco-2);
+}
+.import-result-actions {
+  justify-content: flex-end;
+}
+.import-result-actions:empty {
+  display: none;
+}
+.import-source {
+  overflow-wrap: anywhere;
+}
+.import-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--pnf-espaco-2) var(--pnf-espaco-5);
+  margin: 0;
+  padding: var(--pnf-espaco-3);
+  border: 1px solid var(--pnf-borda);
+  border-radius: var(--pnf-raio-grande);
+  background: var(--pnf-superficie-alternativa);
+}
+.import-summary > div {
+  display: flex;
+  align-items: baseline;
+  gap: var(--pnf-espaco-2);
+}
+.import-summary dt {
+  color: var(--pnf-texto-suave);
+  font: var(--pnf-texto-pequeno);
+}
+.import-summary dd {
+  margin: 0;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.import-status {
+  color: var(--pnf-texto);
+  font-weight: 650;
+}
+.import-progress > progress {
+  width: 100%;
+  height: 8px;
+  accent-color: var(--pnf-destaque);
+}
+.import-progress p {
+  margin-bottom: 0;
+}

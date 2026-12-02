@@ -1,0 +1,24 @@
+node_modules/
+.env
+.env.*
+!.env.example
+**/dist/
+**/.temp/
+*.log
+.DS_Store
+Thumbs.db
+coverage/
+artifacts/
+
+# Pacotes de entrega não pertencem ao repositório-fonte
+*.zip
+*.tar.gz
+
+.vercel/
+instaladores/
+
+servicos/**/compilado/
+**/__pycache__/
+pareamento-camera*.json
+
+/ESP32-CAM - Versao final TCC/

@@ -1,0 +1,5 @@
+
+> peganafrota@1.2.7 verificar:organizacao
+> node ferramentas/verificacoes/verificar-organizacao.mjs
+
+Organização, comandos, workspaces, imports e 49 migrations originais: PASS

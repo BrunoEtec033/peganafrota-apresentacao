@@ -1,0 +1,2120 @@
+
+lint
+lint  PASS
+  arquivos analisados: 276
+  regras: syntax, unresolved-import, undeclared-dependency,
+          no-console-log, no-debugger, trailing-whitespace,
+          final-newline, dead-script
+
+testar
+TAP version 13
+# Subtest: v11 Admin possui sidebar compactável persistida
+ok 1 - v11 Admin possui sidebar compactável persistida
+  ---
+  duration_ms: 1.5621
+  type: 'test'
+  ...
+# Subtest: v11 Admin possui gráficos no overview sem biblioteca externa
+ok 2 - v11 Admin possui gráficos no overview sem biblioteca externa
+  ---
+  duration_ms: 0.7672
+  type: 'test'
+  ...
+# Subtest: Configuração distribuída contém somente URL e chave pública
+ok 3 - Configuração distribuída contém somente URL e chave pública
+  ---
+  duration_ms: 2.2195
+  type: 'test'
+  ...
+# Subtest: Configuração pública rejeita chave privilegiada e formato desconhecido
+ok 4 - Configuração pública rejeita chave privilegiada e formato desconhecido
+  ---
+  duration_ms: 1.7839
+  type: 'test'
+  ...
+# Subtest: Configuração pública exige HTTPS fora de localhost
+ok 5 - Configuração pública exige HTTPS fora de localhost
+  ---
+  duration_ms: 0.486
+  type: 'test'
+  ...
+# Subtest: Compilação sem .env usa configuração pública; ambiente e .env podem substituí-la
+ok 6 - Compilação sem .env usa configuração pública; ambiente e .env podem substituí-la
+  ---
+  duration_ms: 19.1367
+  type: 'test'
+  ...
+# Subtest: CNPJ: aceita formatação e rejeita dígitos incorretos, letras e vazio
+ok 7 - CNPJ: aceita formatação e rejeita dígitos incorretos, letras e vazio
+  ---
+  duration_ms: 1.7907
+  type: 'test'
+  ...
+# Subtest: CNPJ: converte somente campos de cadastro, sem importar sócios ou situação
+ok 8 - CNPJ: converte somente campos de cadastro, sem importar sócios ou situação
+  ---
+  duration_ms: 1.6488
+  type: 'test'
+  ...
+# Subtest: CNPJ: lida com campos opcionais ausentes e não duplica tipo de logradouro
+ok 9 - CNPJ: lida com campos opcionais ausentes e não duplica tipo de logradouro
+  ---
+  duration_ms: 0.7994
+  type: 'test'
+  ...
+# Subtest: CNPJ: rejeita retorno de outra empresa e resposta incompleta
+ok 10 - CNPJ: rejeita retorno de outra empresa e resposta incompleta
+  ---
+  duration_ms: 1.186
+  type: 'test'
+  ...
+# Subtest: CNPJ: consulta pública sem credenciais e reutiliza cache enquanto válido
+ok 11 - CNPJ: consulta pública sem credenciais e reutiliza cache enquanto válido
+  ---
+  duration_ms: 1.035
+  type: 'test'
+  ...
+# Subtest: CNPJ: número inválido nunca inicia uma requisição
+ok 12 - CNPJ: número inválido nunca inicia uma requisição
+  ---
+  duration_ms: 1.4797
+  type: 'test'
+  ...
+# Subtest: CNPJ: erro HTTP 404 permite cadastro manual e nova tentativa
+ok 13 - CNPJ: erro HTTP 404 permite cadastro manual e nova tentativa
+  ---
+  duration_ms: 0.9084
+  type: 'test'
+  ...
+# Subtest: CNPJ: erro HTTP 429 permite cadastro manual e nova tentativa
+ok 14 - CNPJ: erro HTTP 429 permite cadastro manual e nova tentativa
+  ---
+  duration_ms: 3.2186
+  type: 'test'
+  ...
+# Subtest: CNPJ: erro HTTP 500 permite cadastro manual e nova tentativa
+ok 15 - CNPJ: erro HTTP 500 permite cadastro manual e nova tentativa
+  ---
+  duration_ms: 1.1329
+  type: 'test'
+  ...
+# Subtest: CNPJ: falha de rede ou JSON inválido gera erro compreensível
+ok 16 - CNPJ: falha de rede ou JSON inválido gera erro compreensível
+  ---
+  duration_ms: 1.0369
+  type: 'test'
+  ...
+# Subtest: CNPJ: tempo limite encerra consulta sem bloquear formulário
+ok 17 - CNPJ: tempo limite encerra consulta sem bloquear formulário
+  ---
+  duration_ms: 26.158
+  type: 'test'
+  ...
+# Subtest: CNPJ: cancelamento interrompe a requisição e não guarda resposta tardia
+ok 18 - CNPJ: cancelamento interrompe a requisição e não guarda resposta tardia
+  ---
+  duration_ms: 3.1685
+  type: 'test'
+  ...
+# Subtest: CNPJ: sinal já cancelado não inicia consulta
+ok 19 - CNPJ: sinal já cancelado não inicia consulta
+  ---
+  duration_ms: 0.3697
+  type: 'test'
+  ...
+# Subtest: CNPJ: preserva campos digitados, inclusive os apagados durante a consulta
+ok 20 - CNPJ: preserva campos digitados, inclusive os apagados durante a consulta
+  ---
+  duration_ms: 0.4057
+  type: 'test'
+  ...
+# Subtest: CNPJ: troca de empresa apaga somente dados automáticos e mantém correções manuais
+ok 21 - CNPJ: troca de empresa apaga somente dados automáticos e mantém correções manuais
+  ---
+  duration_ms: 0.3251
+  type: 'test'
+  ...
+# Subtest: dashboard inicial é deduplicado entre verificação de acesso e primeira tela
+ok 22 - dashboard inicial é deduplicado entre verificação de acesso e primeira tela
+  ---
+  duration_ms: 1.2083
+  type: 'test'
+  ...
+# Subtest: navegação invalida carregamentos antigos
+ok 23 - navegação invalida carregamentos antigos
+  ---
+  duration_ms: 0.4072
+  type: 'test'
+  ...
+# v16.8 boot direto: PASS
+# Subtest: aplicativos\\painel-administracao\\testes\\teste-entrada-direta.test.mjs
+ok 5 - aplicativos\\painel-administracao\\testes\\teste-entrada-direta.test.mjs
+  ---
+  duration_ms: 131.4778
+  type: 'test'
+  ...
+# Subtest: painel não usa navigator.onLine como fonte de verdade
+ok 25 - painel não usa navigator.onLine como fonte de verdade
+  ---
+  duration_ms: 1.5672
+  type: 'test'
+  ...
+# Subtest: banner responde ao estado de requisições reais
+ok 26 - banner responde ao estado de requisições reais
+  ---
+  duration_ms: 0.3478
+  type: 'test'
+  ...
+# Subtest: respostas HTTP contam como servidor acessível e abort não marca offline
+ok 27 - respostas HTTP contam como servidor acessível e abort não marca offline
+  ---
+  duration_ms: 0.253
+  type: 'test'
+  ...
+# Subtest: mensagem não afirma que as ações foram bloqueadas
+ok 28 - mensagem não afirma que as ações foram bloqueadas
+  ---
+  duration_ms: 0.2879
+  type: 'test'
+  ...
+# boot direto: PASS
+# Subtest: aplicativos\\painel-administracao\\testes\\teste-inicializacao.test.mjs
+ok 7 - aplicativos\\painel-administracao\\testes\\teste-inicializacao.test.mjs
+  ---
+  duration_ms: 141.5157
+  type: 'test'
+  ...
+# Subtest: Admin possui sidebar compactável persistida
+ok 30 - Admin possui sidebar compactável persistida
+  ---
+  duration_ms: 1.3723
+  type: 'test'
+  ...
+# Subtest: Admin possui gráficos no overview sem biblioteca externa
+ok 31 - Admin possui gráficos no overview sem biblioteca externa
+  ---
+  duration_ms: 0.4315
+  type: 'test'
+  ...
+# Subtest: admin possui filtros recolhíveis nas listagens críticas
+ok 32 - admin possui filtros recolhíveis nas listagens críticas
+  ---
+  duration_ms: 1.4336
+  type: 'test'
+  ...
+# Subtest: admin possui busca global e atalho Ctrl+K
+ok 33 - admin possui busca global e atalho Ctrl+K
+  ---
+  duration_ms: 0.2796
+  type: 'test'
+  ...
+# Subtest: listagens críticas mantêm filtros e busca global
+ok 34 - listagens críticas mantêm filtros e busca global
+  ---
+  duration_ms: 3.2907
+  type: 'test'
+  ...
+# Subtest: sidebar continua compactável e persistida
+ok 35 - sidebar continua compactável e persistida
+  ---
+  duration_ms: 0.4335
+  type: 'test'
+  ...
+# Subtest: overview usa gráficos variados sem donut e resumo compacto
+ok 36 - overview usa gráficos variados sem donut e resumo compacto
+  ---
+  duration_ms: 0.4147
+  type: 'test'
+  ...
+# Subtest: painel mantém título, resumo e ações com contraste
+ok 37 - painel mantém título, resumo e ações com contraste
+  ---
+  duration_ms: 0.2501
+  type: 'test'
+  ...
+# Subtest: Admin Web não deixa imports nomeados quebrados chegarem ao navegador
+ok 38 - Admin Web não deixa imports nomeados quebrados chegarem ao navegador
+  ---
+  duration_ms: 0.9816
+  type: 'test'
+  ...
+# Subtest: fluxo TOTP antigo não faz parte do Admin Web
+ok 39 - fluxo TOTP antigo não faz parte do Admin Web
+  ---
+  duration_ms: 1.9281
+  type: 'test'
+  ...
+# Subtest: chamadas paralelas compartilham a renovação e não recuperam sessão encerrada
+ok 40 - chamadas paralelas compartilham a renovação e não recuperam sessão encerrada
+  ---
+  duration_ms: 43.621
+  type: 'test'
+  ...
+# Subtest: sessão encerrada em 403 retorna ao login e falha temporária preserva o acesso
+ok 41 - sessão encerrada em 403 retorna ao login e falha temporária preserva o acesso
+  ---
+  duration_ms: 3.7433
+  type: 'test'
+  ...
+# Subtest: Admin não depende de navigator.onLine
+ok 42 - Admin não depende de navigator.onLine
+  ---
+  duration_ms: 1.3685
+  type: 'test'
+  ...
+# Subtest: Admin confirma indisponibilidade pelo endpoint de saúde
+ok 43 - Admin confirma indisponibilidade pelo endpoint de saúde
+  ---
+  duration_ms: 0.302
+  type: 'test'
+  ...
+# Subtest: qualquer resposta HTTP restaura estado disponível
+ok 44 - qualquer resposta HTTP restaura estado disponível
+  ---
+  duration_ms: 0.365
+  type: 'test'
+  ...
+# Subtest: primeiro administrador usa senha direta, sem convite
+ok 45 - primeiro administrador usa senha direta, sem convite
+  ---
+  duration_ms: 1.5668
+  type: 'test'
+  ...
+# Subtest: senha não é persistida no payload auditável da operação
+ok 46 - senha não é persistida no payload auditável da operação
+  ---
+  duration_ms: 0.4067
+  type: 'test'
+  ...
+# Subtest: vínculo nasce ativo e convite é ignorado
+ok 47 - vínculo nasce ativo e convite é ignorado
+  ---
+  duration_ms: 0.2633
+  type: 'test'
+  ...
+# Subtest: admin usa barras segmentadas, colunas e barras horizontais
+ok 48 - admin usa barras segmentadas, colunas e barras horizontais
+  ---
+  duration_ms: 1.556
+  type: 'test'
+  ...
+# Subtest: admin tem resumo compacto
+ok 49 - admin tem resumo compacto
+  ---
+  duration_ms: 0.3677
+  type: 'test'
+  ...
+# Subtest: botões admin têm contraste reforçado
+ok 50 - botões admin têm contraste reforçado
+  ---
+  duration_ms: 0.3181
+  type: 'test'
+  ...
+# Subtest: graficos do admin usam modelos sem donut segmentado
+ok 51 - graficos do admin usam modelos sem donut segmentado
+  ---
+  duration_ms: 2.5808
+  type: 'test'
+  ...
+# Subtest: admin possui page head contextual e summary rail
+ok 52 - admin possui page head contextual e summary rail
+  ---
+  duration_ms: 1.0145
+  type: 'test'
+  ...
+# Subtest: painel oferece gestão de todos os usuários da empresa
+ok 53 - painel oferece gestão de todos os usuários da empresa
+  ---
+  duration_ms: 4.7334
+  type: 'test'
+  ...
+# Subtest: redefinição de senha fica exclusivamente no backend com Auth Admin
+ok 54 - redefinição de senha fica exclusivamente no backend com Auth Admin
+  ---
+  duration_ms: 0.6062
+  type: 'test'
+  ...
+# Subtest: exclusão individual protege o último administrador
+ok 55 - exclusão individual protege o último administrador
+  ---
+  duration_ms: 2.7403
+  type: 'test'
+  ...
+# Subtest: empresa só pode ser apagada fisicamente depois de arquivada
+ok 56 - empresa só pode ser apagada fisicamente depois de arquivada
+  ---
+  duration_ms: 0.3484
+  type: 'test'
+  ...
+# Subtest: purge remove dados operacionais e preserva trilha global saneada
+ok 57 - purge remove dados operacionais e preserva trilha global saneada
+  ---
+  duration_ms: 0.4293
+  type: 'test'
+  ...
+# Subtest: v11 Desktop possui menu lateral compactável e atalho Ctrl+B
+ok 58 - v11 Desktop possui menu lateral compactável e atalho Ctrl+B
+  ---
+  duration_ms: 1.3657
+  type: 'test'
+  ...
+# Subtest: v11 Desktop possui gráficos leves e animações respeitando o design
+ok 59 - v11 Desktop possui gráficos leves e animações respeitando o design
+  ---
+  duration_ms: 0.3643
+  type: 'test'
+  ...
+# Subtest: v11 Electron reduz gravações do estado da janela durante resize
+ok 60 - v11 Electron reduz gravações do estado da janela durante resize
+  ---
+  duration_ms: 0.2254
+  type: 'test'
+  ...
+# Subtest: central aceita XLSX, CSV e colagem e possui os sete fluxos de alto volume
+ok 61 - central aceita XLSX, CSV e colagem e possui os sete fluxos de alto volume
+  ---
+  duration_ms: 1.8834
+  type: 'test'
+  ...
+# Subtest: modelos Excel oficiais estão empacotados e não são placeholders vazios
+ok 62 - modelos Excel oficiais estão empacotados e não são placeholders vazios
+  ---
+  duration_ms: 3.5024
+  type: 'test'
+  ...
+# Subtest: telas volumosas oferecem atalho contextual para a importação correta
+ok 63 - telas volumosas oferecem atalho contextual para a importação correta
+  ---
+  duration_ms: 14.0387
+  type: 'test'
+  ...
+# Subtest: operador pode abrir a central, mas cada modelo continua filtrado por permissão
+ok 64 - operador pode abrir a central, mas cada modelo continua filtrado por permissão
+  ---
+  duration_ms: 2.5822
+  type: 'test'
+  ...
+# Subtest: salvar modelo XLSX usa IPC dedicado e whitelist
+ok 65 - salvar modelo XLSX usa IPC dedicado e whitelist
+  ---
+  duration_ms: 1.2772
+  type: 'test'
+  ...
+# Subtest: build leva o parser XLSX e os templates, sem adicionar biblioteca de planilha
+ok 66 - build leva o parser XLSX e os templates, sem adicionar biblioteca de planilha
+  ---
+  duration_ms: 1.9182
+  type: 'test'
+  ...
+# Subtest: abastecimentos preservam sequência por veículo e importação tem concorrência controlada
+ok 67 - abastecimentos preservam sequência por veículo e importação tem concorrência controlada
+  ---
+  duration_ms: 0.7376
+  type: 'test'
+  ...
+# Subtest: listas de referência usam cache curto e deduplicam requisições em andamento
+ok 68 - listas de referência usam cache curto e deduplicam requisições em andamento
+  ---
+  duration_ms: 1.3185
+  type: 'test'
+  ...
+# Subtest: paginação de históricos grandes busca lotes em paralelo
+ok 69 - paginação de históricos grandes busca lotes em paralelo
+  ---
+  duration_ms: 0.3101
+  type: 'test'
+  ...
+# Subtest: telas com múltiplas dependências usam Promise.all
+ok 70 - telas com múltiplas dependências usam Promise.all
+  ---
+  duration_ms: 0.5527
+  type: 'test'
+  ...
+# Subtest: Pátio não baixa o histórico inteiro só para mostrar movimentos recentes
+ok 71 - Pátio não baixa o histórico inteiro só para mostrar movimentos recentes
+  ---
+  duration_ms: 0.1844
+  type: 'test'
+  ...
+# Subtest: build não empacota implementação v8 não importada
+ok 72 - build não empacota implementação v8 não importada
+  ---
+  duration_ms: 0.2376
+  type: 'test'
+  ...
+# Subtest: Preview permite IP privado literal 192.168.1.50
+ok 73 - Preview permite IP privado literal 192.168.1.50
+  ---
+  duration_ms: 1.9547
+  type: 'test'
+  ...
+# Subtest: Preview permite IP privado literal 10.0.0.8
+ok 74 - Preview permite IP privado literal 10.0.0.8
+  ---
+  duration_ms: 0.3043
+  type: 'test'
+  ...
+# Subtest: Preview permite IP privado literal 172.16.1.8
+ok 75 - Preview permite IP privado literal 172.16.1.8
+  ---
+  duration_ms: 0.1382
+  type: 'test'
+  ...
+# Subtest: Preview permite IP privado literal 172.31.255.254
+ok 76 - Preview permite IP privado literal 172.31.255.254
+  ---
+  duration_ms: 0.108
+  type: 'test'
+  ...
+# Subtest: Preview rejeita destino não permitido 127.0.0.1
+ok 77 - Preview rejeita destino não permitido 127.0.0.1
+  ---
+  duration_ms: 0.1971
+  type: 'test'
+  ...
+# Subtest: Preview rejeita destino não permitido 169.254.169.254
+ok 78 - Preview rejeita destino não permitido 169.254.169.254
+  ---
+  duration_ms: 0.1055
+  type: 'test'
+  ...
+# Subtest: Preview rejeita destino não permitido 8.8.8.8
+ok 79 - Preview rejeita destino não permitido 8.8.8.8
+  ---
+  duration_ms: 0.1386
+  type: 'test'
+  ...
+# Subtest: Preview rejeita destino não permitido 172.15.1.2
+ok 80 - Preview rejeita destino não permitido 172.15.1.2
+  ---
+  duration_ms: 1.3754
+  type: 'test'
+  ...
+# Subtest: Preview rejeita destino não permitido 172.32.1.2
+ok 81 - Preview rejeita destino não permitido 172.32.1.2
+  ---
+  duration_ms: 0.2217
+  type: 'test'
+  ...
+# Subtest: Preview rejeita destino não permitido localhost
+ok 82 - Preview rejeita destino não permitido localhost
+  ---
+  duration_ms: 0.3191
+  type: 'test'
+  ...
+# Subtest: Preview rejeita destino não permitido 192.168.1.8:8080
+ok 83 - Preview rejeita destino não permitido 192.168.1.8:8080
+  ---
+  duration_ms: 0.1514
+  type: 'test'
+  ...
+# Subtest: Preview rejeita destino não permitido http://192.168.1.8
+ok 84 - Preview rejeita destino não permitido http://192.168.1.8
+  ---
+  duration_ms: 0.133
+  type: 'test'
+  ...
+# Subtest: Preview rejeita destino não permitido 192.168.01.8
+ok 85 - Preview rejeita destino não permitido 192.168.01.8
+  ---
+  duration_ms: 0.079
+  type: 'test'
+  ...
+# Subtest: Preview rejeita destino não permitido 192.168.1.256
+ok 86 - Preview rejeita destino não permitido 192.168.1.256
+  ---
+  duration_ms: 0.0639
+  type: 'test'
+  ...
+# Subtest: Preview rejeita destino não permitido 192.168.1.0
+ok 87 - Preview rejeita destino não permitido 192.168.1.0
+  ---
+  duration_ms: 0.087
+  type: 'test'
+  ...
+# Subtest: Preview rejeita destino não permitido 192.168.1.255
+ok 88 - Preview rejeita destino não permitido 192.168.1.255
+  ---
+  duration_ms: 0.0608
+  type: 'test'
+  ...
+# Subtest: Preview rejeita destino não permitido 192.168.1.8/abc
+ok 89 - Preview rejeita destino não permitido 192.168.1.8/abc
+  ---
+  duration_ms: 0.0811
+  type: 'test'
+  ...
+# Subtest: Preview rejeita destino não permitido 192.168.1.8@host
+ok 90 - Preview rejeita destino não permitido 192.168.1.8@host
+  ---
+  duration_ms: 0.0564
+  type: 'test'
+  ...
+# Subtest: Preview rejeita destino não permitido ::1
+ok 91 - Preview rejeita destino não permitido ::1
+  ---
+  duration_ms: 0.0535
+  type: 'test'
+  ...
+# Subtest: Preview guarda chave cifrada por usuário e empresa; nunca devolve chave
+ok 92 - Preview guarda chave cifrada por usuário e empresa; nunca devolve chave
+  ---
+  duration_ms: 50.1425
+  type: 'test'
+  ...
+# Subtest: Preview envia somente chave local para rota fixa; sessão fica no Supabase
+ok 93 - Preview envia somente chave local para rota fixa; sessão fica no Supabase
+  ---
+  duration_ms: 5.9158
+  type: 'test'
+  ...
+# Subtest: Preview verifica permissão, empresa e câmera no servidor {"outraEmpresa":true}
+ok 94 - Preview verifica permissão, empresa e câmera no servidor {"outraEmpresa":true}
+  ---
+  duration_ms: 2.2685
+  type: 'test'
+  ...
+# Subtest: Preview verifica permissão, empresa e câmera no servidor {"desativada":true}
+ok 95 - Preview verifica permissão, empresa e câmera no servidor {"desativada":true}
+  ---
+  duration_ms: 2.1836
+  type: 'test'
+  ...
+# Subtest: Preview verifica permissão, empresa e câmera no servidor {"revogada":true}
+ok 96 - Preview verifica permissão, empresa e câmera no servidor {"revogada":true}
+  ---
+  duration_ms: 1.7982
+  type: 'test'
+  ...
+# Subtest: Preview verifica permissão, empresa e câmera no servidor {"contexto":{"authenticated":true,"sessionState":"ACTIVE","userId":"11111111-1111-4111-8111-111111111111","companyId":"11111111-1111-4111-8111-111111111111","permissions":[]}}
+ok 97 - Preview verifica permissão, empresa e câmera no servidor {"contexto":{"authenticated":true,"sessionState":"ACTIVE","userId":"11111111-1111-4111-8111-111111111111","companyId":"11111111-1111-4111-8111-111111111111","permissions":[]}}
+  ---
+  duration_ms: 1.7935
+  type: 'test'
+  ...
+# Subtest: Preview verifica permissão, empresa e câmera no servidor {"contexto":{"authenticated":true,"sessionState":"SUSPENDED","userId":"11111111-1111-4111-8111-111111111111","companyId":"11111111-1111-4111-8111-111111111111","permissions":["cameras.read"]}}
+ok 98 - Preview verifica permissão, empresa e câmera no servidor {"contexto":{"authenticated":true,"sessionState":"SUSPENDED","userId":"11111111-1111-4111-8111-111111111111","companyId":"11111111-1111-4111-8111-111111111111","permissions":["cameras.read"]}}
+  ---
+  duration_ms: 2.3281
+  type: 'test'
+  ...
+# Subtest: Preview só mantém credenciais em memória quando não há criptografia
+ok 99 - Preview só mantém credenciais em memória quando não há criptografia
+  ---
+  duration_ms: 2.6138
+  type: 'test'
+  ...
+# Subtest: Preview rejeita tipo, tamanho ou imagem inválida {"tipo":"image/svg+xml"}
+ok 100 - Preview rejeita tipo, tamanho ou imagem inválida {"tipo":"image/svg+xml"}
+  ---
+  duration_ms: 3.7907
+  type: 'test'
+  ...
+# Subtest: Preview rejeita tipo, tamanho ou imagem inválida {"jpeg":307201}
+ok 101 - Preview rejeita tipo, tamanho ou imagem inválida {"jpeg":307201}
+  ---
+  duration_ms: 4.0343
+  type: 'test'
+  ...
+# Subtest: Preview rejeita tipo, tamanho ou imagem inválida {"jpeg":17}
+ok 102 - Preview rejeita tipo, tamanho ou imagem inválida {"jpeg":17}
+  ---
+  duration_ms: 7.7195
+  type: 'test'
+  ...
+# Subtest: Preview rejeita dimensões abusivas antes de devolver imagem ao renderer
+ok 103 - Preview rejeita dimensões abusivas antes de devolver imagem ao renderer
+  ---
+  duration_ms: 0.3377
+  type: 'test'
+  ...
+# Subtest: Encerrar visualização invalida imagem ainda em trânsito
+ok 104 - Encerrar visualização invalida imagem ainda em trânsito
+  ---
+  duration_ms: 3.8756
+  type: 'test'
+  ...
+# Subtest: Permissão expira: revogação não fica oculta por cache permanente
+ok 105 - Permissão expira: revogação não fica oculta por cache permanente
+  ---
+  duration_ms: 3.8952
+  type: 'test'
+  ...
+# Subtest: Chave local guardada para um usuário não aparece para outro usuário
+ok 106 - Chave local guardada para um usuário não aparece para outro usuário
+  ---
+  duration_ms: 6.2535
+  type: 'test'
+  ...
+# Subtest: Desktop não usa navigator.onLine nem eventos online/offline
+ok 107 - Desktop não usa navigator.onLine nem eventos online/offline
+  ---
+  duration_ms: 1.4087
+  type: 'test'
+  ...
+# Subtest: Desktop confirma indisponibilidade pelo health real do Supabase
+ok 108 - Desktop confirma indisponibilidade pelo health real do Supabase
+  ---
+  duration_ms: 0.3468
+  type: 'test'
+  ...
+# Subtest: falha de rota específica não declara servidor offline antes da sondagem
+ok 109 - falha de rota específica não declara servidor offline antes da sondagem
+  ---
+  duration_ms: 0.2294
+  type: 'test'
+  ...
+# Subtest: contrato de dados: dashboard
+ok 110 - contrato de dados: dashboard
+  ---
+  duration_ms: 38.6979
+  type: 'test'
+  ...
+# Subtest: contrato de dados: vehicles.list
+ok 111 - contrato de dados: vehicles.list
+  ---
+  duration_ms: 1.5411
+  type: 'test'
+  ...
+# Subtest: contrato de dados: vehicles.create
+ok 112 - contrato de dados: vehicles.create
+  ---
+  duration_ms: 0.8408
+  type: 'test'
+  ...
+# Subtest: contrato de dados: vehicles.get
+ok 113 - contrato de dados: vehicles.get
+  ---
+  duration_ms: 0.5427
+  type: 'test'
+  ...
+# Subtest: contrato de dados: vehicles.update
+ok 114 - contrato de dados: vehicles.update
+  ---
+  duration_ms: 0.6122
+  type: 'test'
+  ...
+# Subtest: contrato de dados: vehicles.setStatus
+ok 115 - contrato de dados: vehicles.setStatus
+  ---
+  duration_ms: 0.5209
+  type: 'test'
+  ...
+# Subtest: contrato de dados: vehicles.archive
+ok 116 - contrato de dados: vehicles.archive
+  ---
+  duration_ms: 0.4675
+  type: 'test'
+  ...
+# Subtest: contrato de dados: vehicles.unarchive
+ok 117 - contrato de dados: vehicles.unarchive
+  ---
+  duration_ms: 2.0387
+  type: 'test'
+  ...
+# Subtest: contrato de dados: drivers.list
+ok 118 - contrato de dados: drivers.list
+  ---
+  duration_ms: 2.2023
+  type: 'test'
+  ...
+# Subtest: contrato de dados: drivers.get
+ok 119 - contrato de dados: drivers.get
+  ---
+  duration_ms: 1.1049
+  type: 'test'
+  ...
+# Subtest: contrato de dados: drivers.create
+ok 120 - contrato de dados: drivers.create
+  ---
+  duration_ms: 1.0603
+  type: 'test'
+  ...
+# Subtest: contrato de dados: drivers.update
+ok 121 - contrato de dados: drivers.update
+  ---
+  duration_ms: 0.4757
+  type: 'test'
+  ...
+# Subtest: contrato de dados: drivers.eligible
+ok 122 - contrato de dados: drivers.eligible
+  ---
+  duration_ms: 0.6287
+  type: 'test'
+  ...
+# Subtest: contrato de dados: drivers.setActive
+ok 123 - contrato de dados: drivers.setActive
+  ---
+  duration_ms: 0.3837
+  type: 'test'
+  ...
+# Subtest: contrato de dados: drivers.archive
+ok 124 - contrato de dados: drivers.archive
+  ---
+  duration_ms: 0.3252
+  type: 'test'
+  ...
+# Subtest: contrato de dados: drivers.unarchive
+ok 125 - contrato de dados: drivers.unarchive
+  ---
+  duration_ms: 0.3989
+  type: 'test'
+  ...
+# Subtest: contrato de dados: locations.list
+ok 126 - contrato de dados: locations.list
+  ---
+  duration_ms: 0.4257
+  type: 'test'
+  ...
+# Subtest: contrato de dados: locations.eligible
+ok 127 - contrato de dados: locations.eligible
+  ---
+  duration_ms: 0.6378
+  type: 'test'
+  ...
+# Subtest: contrato de dados: locations.create
+ok 128 - contrato de dados: locations.create
+  ---
+  duration_ms: 0.3949
+  type: 'test'
+  ...
+# Subtest: contrato de dados: locations.update
+ok 129 - contrato de dados: locations.update
+  ---
+  duration_ms: 0.3926
+  type: 'test'
+  ...
+# Subtest: contrato de dados: locations.setActive
+ok 130 - contrato de dados: locations.setActive
+  ---
+  duration_ms: 0.7799
+  type: 'test'
+  ...
+# Subtest: contrato de dados: locations.archive
+ok 131 - contrato de dados: locations.archive
+  ---
+  duration_ms: 0.4669
+  type: 'test'
+  ...
+# Subtest: contrato de dados: locations.unarchive
+ok 132 - contrato de dados: locations.unarchive
+  ---
+  duration_ms: 0.3641
+  type: 'test'
+  ...
+# Subtest: contrato de dados: trips.list
+ok 133 - contrato de dados: trips.list
+  ---
+  duration_ms: 0.5136
+  type: 'test'
+  ...
+# Subtest: contrato de dados: trips.recent
+ok 134 - contrato de dados: trips.recent
+  ---
+  duration_ms: 0.4217
+  type: 'test'
+  ...
+# Subtest: contrato de dados: trips.count
+ok 135 - contrato de dados: trips.count
+  ---
+  duration_ms: 0.7452
+  type: 'test'
+  ...
+# Subtest: contrato de dados: trips.create
+ok 136 - contrato de dados: trips.create
+  ---
+  duration_ms: 0.8331
+  type: 'test'
+  ...
+# Subtest: contrato de dados: trips.start
+ok 137 - contrato de dados: trips.start
+  ---
+  duration_ms: 0.4831
+  type: 'test'
+  ...
+# Subtest: contrato de dados: trips.complete
+ok 138 - contrato de dados: trips.complete
+  ---
+  duration_ms: 0.3361
+  type: 'test'
+  ...
+# Subtest: contrato de dados: trips.cancel
+ok 139 - contrato de dados: trips.cancel
+  ---
+  duration_ms: 0.2656
+  type: 'test'
+  ...
+# Subtest: contrato de dados: fuelings.list
+ok 140 - contrato de dados: fuelings.list
+  ---
+  duration_ms: 0.4134
+  type: 'test'
+  ...
+# Subtest: contrato de dados: fuelings.recent
+ok 141 - contrato de dados: fuelings.recent
+  ---
+  duration_ms: 0.2756
+  type: 'test'
+  ...
+# Subtest: contrato de dados: fuelings.count
+ok 142 - contrato de dados: fuelings.count
+  ---
+  duration_ms: 0.3338
+  type: 'test'
+  ...
+# Subtest: contrato de dados: fuelings.create
+ok 143 - contrato de dados: fuelings.create
+  ---
+  duration_ms: 0.3928
+  type: 'test'
+  ...
+# Subtest: contrato de dados: maintenance.list
+ok 144 - contrato de dados: maintenance.list
+  ---
+  duration_ms: 0.7087
+  type: 'test'
+  ...
+# Subtest: contrato de dados: maintenance.recent
+ok 145 - contrato de dados: maintenance.recent
+  ---
+  duration_ms: 0.3099
+  type: 'test'
+  ...
+# Subtest: contrato de dados: maintenance.count
+ok 146 - contrato de dados: maintenance.count
+  ---
+  duration_ms: 0.3586
+  type: 'test'
+  ...
+# Subtest: contrato de dados: maintenance.schedule
+ok 147 - contrato de dados: maintenance.schedule
+  ---
+  duration_ms: 0.4275
+  type: 'test'
+  ...
+# Subtest: contrato de dados: maintenance.start
+ok 148 - contrato de dados: maintenance.start
+  ---
+  duration_ms: 0.3924
+  type: 'test'
+  ...
+# Subtest: contrato de dados: maintenance.complete
+ok 149 - contrato de dados: maintenance.complete
+  ---
+  duration_ms: 1.0399
+  type: 'test'
+  ...
+# Subtest: contrato de dados: maintenance.cancel
+ok 150 - contrato de dados: maintenance.cancel
+  ---
+  duration_ms: 0.5267
+  type: 'test'
+  ...
+# Subtest: contrato de dados: yard
+ok 151 - contrato de dados: yard
+  ---
+  duration_ms: 0.4791
+  type: 'test'
+  ...
+# Subtest: contrato de dados: movements.list
+ok 152 - contrato de dados: movements.list
+  ---
+  duration_ms: 0.3959
+  type: 'test'
+  ...
+# Subtest: contrato de dados: movements.recent
+ok 153 - contrato de dados: movements.recent
+  ---
+  duration_ms: 0.3154
+  type: 'test'
+  ...
+# Subtest: contrato de dados: movements.count
+ok 154 - contrato de dados: movements.count
+  ---
+  duration_ms: 0.5433
+  type: 'test'
+  ...
+# Subtest: contrato de dados: movements.register
+ok 155 - contrato de dados: movements.register
+  ---
+  duration_ms: 0.375
+  type: 'test'
+  ...
+# Subtest: contrato de dados: movements.presence
+ok 156 - contrato de dados: movements.presence
+  ---
+  duration_ms: 0.2965
+  type: 'test'
+  ...
+# Subtest: contrato de dados: odometer.history
+ok 157 - contrato de dados: odometer.history
+  ---
+  duration_ms: 0.2405
+  type: 'test'
+  ...
+# Subtest: contrato de dados: odometer.ledger
+ok 158 - contrato de dados: odometer.ledger
+  ---
+  duration_ms: 0.2314
+  type: 'test'
+  ...
+# Subtest: contrato de dados: odometer.adjust
+ok 159 - contrato de dados: odometer.adjust
+  ---
+  duration_ms: 0.3936
+  type: 'test'
+  ...
+# Subtest: contrato de dados: company.get
+ok 160 - contrato de dados: company.get
+  ---
+  duration_ms: 0.2899
+  type: 'test'
+  ...
+# Subtest: contrato de dados: company.update
+ok 161 - contrato de dados: company.update
+  ---
+  duration_ms: 1.0518
+  type: 'test'
+  ...
+# Subtest: contrato de dados: company.members
+ok 162 - contrato de dados: company.members
+  ---
+  duration_ms: 0.3483
+  type: 'test'
+  ...
+# Subtest: contrato de dados: users.list
+ok 163 - contrato de dados: users.list
+  ---
+  duration_ms: 1.4045
+  type: 'test'
+  ...
+# Subtest: contrato de dados: users.invite
+ok 164 - contrato de dados: users.invite
+  ---
+  duration_ms: 0.4299
+  type: 'test'
+  ...
+# Subtest: contrato de dados: users.create
+ok 165 - contrato de dados: users.create
+  ---
+  duration_ms: 0.3779
+  type: 'test'
+  ...
+# Subtest: contrato de dados: users.deactivate
+ok 166 - contrato de dados: users.deactivate
+  ---
+  duration_ms: 0.3243
+  type: 'test'
+  ...
+# Subtest: contrato de dados: users.reactivate
+ok 167 - contrato de dados: users.reactivate
+  ---
+  duration_ms: 0.2876
+  type: 'test'
+  ...
+# Subtest: contrato de dados: users.changeRole
+ok 168 - contrato de dados: users.changeRole
+  ---
+  duration_ms: 0.296
+  type: 'test'
+  ...
+# Subtest: contrato de dados: reports.monthlyCosts
+ok 169 - contrato de dados: reports.monthlyCosts
+  ---
+  duration_ms: 0.2949
+  type: 'test'
+  ...
+# Subtest: contrato de dados: reports.vehicleCosts
+ok 170 - contrato de dados: reports.vehicleCosts
+  ---
+  duration_ms: 0.2655
+  type: 'test'
+  ...
+# Subtest: contrato de dados: reports.maintenanceDue
+ok 171 - contrato de dados: reports.maintenanceDue
+  ---
+  duration_ms: 0.2622
+  type: 'test'
+  ...
+# Subtest: contrato de dados: reports.recentMovements
+ok 172 - contrato de dados: reports.recentMovements
+  ---
+  duration_ms: 0.2361
+  type: 'test'
+  ...
+# Subtest: contrato de dados: audit.list
+ok 173 - contrato de dados: audit.list
+  ---
+  duration_ms: 0.3715
+  type: 'test'
+  ...
+# Subtest: contrato de dados: touchLastSeen
+ok 174 - contrato de dados: touchLastSeen
+  ---
+  duration_ms: 0.2462
+  type: 'test'
+  ...
+# Subtest: contrato de dados: reports.fuelEfficiency
+ok 175 - contrato de dados: reports.fuelEfficiency
+  ---
+  duration_ms: 0.2512
+  type: 'test'
+  ...
+# Subtest: contrato de dados: vehicles.page
+ok 176 - contrato de dados: vehicles.page
+  ---
+  duration_ms: 0.4815
+  type: 'test'
+  ...
+# Subtest: listas de referência usam cache curto e deduplicam requisições em andamento
+ok 177 - listas de referência usam cache curto e deduplicam requisições em andamento
+  ---
+  duration_ms: 2.1232
+  type: 'test'
+  ...
+# Subtest: paginação de históricos grandes busca lotes em paralelo
+ok 178 - paginação de históricos grandes busca lotes em paralelo
+  ---
+  duration_ms: 0.3486
+  type: 'test'
+  ...
+# Subtest: telas com múltiplas dependências usam Promise.all
+ok 179 - telas com múltiplas dependências usam Promise.all
+  ---
+  duration_ms: 0.5573
+  type: 'test'
+  ...
+# Subtest: Pátio não baixa o histórico inteiro só para mostrar movimentos recentes
+ok 180 - Pátio não baixa o histórico inteiro só para mostrar movimentos recentes
+  ---
+  duration_ms: 0.2279
+  type: 'test'
+  ...
+# Subtest: não existe cópia paralela das telas no repositório
+ok 181 - não existe cópia paralela das telas no repositório
+  ---
+  duration_ms: 0.8254
+  type: 'test'
+  ...
+# Subtest: listas operacionais usam explorador com busca, filtros e paginação
+ok 182 - listas operacionais usam explorador com busca, filtros e paginação
+  ---
+  duration_ms: 1.9054
+  type: 'test'
+  ...
+# Subtest: arquivados podem ficar ocultos sem perder acesso ao histórico
+ok 183 - arquivados podem ficar ocultos sem perder acesso ao histórico
+  ---
+  duration_ms: 0.3233
+  type: 'test'
+  ...
+# Subtest: menu tem grupos recolhíveis, busca global e atalhos de teclado
+ok 184 - menu tem grupos recolhíveis, busca global e atalhos de teclado
+  ---
+  duration_ms: 0.296
+  type: 'test'
+  ...
+# Subtest: confirmAction entrega o resultado pelo close do modal
+ok 185 - confirmAction entrega o resultado pelo close do modal
+  ---
+  duration_ms: 6.9622
+  type: 'test'
+  ...
+# Subtest: as telas possuem detalhes e gestão das principais entidades
+ok 186 - as telas possuem detalhes e gestão das principais entidades
+  ---
+  duration_ms: 8.5033
+  type: 'test'
+  ...
+# Subtest: a tela de histórico de alterações não é oferecida na interface
+ok 187 - a tela de histórico de alterações não é oferecida na interface
+  ---
+  duration_ms: 3.2459
+  type: 'test'
+  ...
+# Subtest: a importação por planilha está disponível
+ok 188 - a importação por planilha está disponível
+  ---
+  duration_ms: 2.1496
+  type: 'test'
+  ...
+# Subtest: rotas de veículo e motorista apontam para detalhes reais
+ok 189 - rotas de veículo e motorista apontam para detalhes reais
+  ---
+  duration_ms: 2.6926
+  type: 'test'
+  ...
+# Subtest: ações destrutivas pedem motivo sem browser prompt
+ok 190 - ações destrutivas pedem motivo sem browser prompt
+  ---
+  duration_ms: 8.0614
+  type: 'test'
+  ...
+# Subtest: equipe usa admin-users e protege o próprio acesso na interface
+ok 191 - equipe usa admin-users e protege o próprio acesso na interface
+  ---
+  duration_ms: 11.3731
+  type: 'test'
+  ...
+# Subtest: pátio usa snapshot server-side e linguagem operacional clara
+ok 192 - pátio usa snapshot server-side e linguagem operacional clara
+  ---
+  duration_ms: 16.9915
+  type: 'test'
+  ...
+# Subtest: listas não possuem o antigo limite silencioso de 200
+ok 193 - listas não possuem o antigo limite silencioso de 200
+  ---
+  duration_ms: 11.8674
+  type: 'test'
+  ...
+# Subtest: builds exigem configuração remota e não usam fallback localhost
+ok 194 - builds exigem configuração remota e não usam fallback localhost
+  ---
+  duration_ms: 2.3023
+  type: 'test'
+  ...
+# Subtest: repositório protege .env e inclui migration de completude
+ok 195 - repositório protege .env e inclui migration de completude
+  ---
+  duration_ms: 2.0775
+  type: 'test'
+  ...
+# Subtest: convite de equipe tem ativação pública de senha sem MFA
+ok 196 - convite de equipe tem ativação pública de senha sem MFA
+  ---
+  duration_ms: 15.2886
+  type: 'test'
+  ...
+# Subtest: o cliente detecta backend remoto desatualizado e força refresh do PostgREST
+ok 197 - o cliente detecta backend remoto desatualizado e força refresh do PostgREST
+  ---
+  duration_ms: 6.5875
+  type: 'test'
+  ...
+# Subtest: voltar dos detalhes mantém a consulta e não cria um ciclo entre duas telas
+ok 198 - voltar dos detalhes mantém a consulta e não cria um ciclo entre duas telas
+  ---
+  duration_ms: 1.3914
+  type: 'test'
+  ...
+# Subtest: atalhos voltam para a tela sem reabrir o cadastro automaticamente
+ok 199 - atalhos voltam para a tela sem reabrir o cadastro automaticamente
+  ---
+  duration_ms: 0.2497
+  type: 'test'
+  ...
+# Subtest: acesso direto tem destino seguro e limpar remove a navegação da sessão anterior
+ok 200 - acesso direto tem destino seguro e limpar remove a navegação da sessão anterior
+  ---
+  duration_ms: 0.24
+  type: 'test'
+  ...
+# Subtest: redirecionamento de endereço antigo não deixa a tela removida no caminho de volta
+ok 201 - redirecionamento de endereço antigo não deixa a tela removida no caminho de volta
+  ---
+  duration_ms: 0.1994
+  type: 'test'
+  ...
+# Subtest: Desktop possui menu lateral compactável e atalho Ctrl+B
+ok 202 - Desktop possui menu lateral compactável e atalho Ctrl+B
+  ---
+  duration_ms: 2.0104
+  type: 'test'
+  ...
+# Subtest: Desktop possui gráficos leves e animações respeitando o design
+ok 203 - Desktop possui gráficos leves e animações respeitando o design
+  ---
+  duration_ms: 0.3896
+  type: 'test'
+  ...
+# Subtest: Electron reduz gravações do estado da janela durante resize
+ok 204 - Electron reduz gravações do estado da janela durante resize
+  ---
+  duration_ms: 3.3482
+  type: 'test'
+  ...
+# Subtest: listas operacionais usam explorador com busca, filtros e paginação
+ok 205 - listas operacionais usam explorador com busca, filtros e paginação
+  ---
+  duration_ms: 1.884
+  type: 'test'
+  ...
+# Subtest: arquivados podem ficar ocultos sem perder acesso ao histórico
+ok 206 - arquivados podem ficar ocultos sem perder acesso ao histórico
+  ---
+  duration_ms: 0.5061
+  type: 'test'
+  ...
+# Subtest: menu tem grupos recolhíveis, busca global e atalhos de teclado
+ok 207 - menu tem grupos recolhíveis, busca global e atalhos de teclado
+  ---
+  duration_ms: 0.341
+  type: 'test'
+  ...
+# Subtest: confirmAction entrega o resultado pelo close do modal
+ok 208 - confirmAction entrega o resultado pelo close do modal
+  ---
+  duration_ms: 4.3951
+  type: 'test'
+  ...
+# Subtest: v8 possui detalhes e gestão das principais entidades
+ok 209 - v8 possui detalhes e gestão das principais entidades
+  ---
+  duration_ms: 10.1231
+  type: 'test'
+  ...
+# Subtest: rotas de veículo e motorista apontam para detalhes reais
+ok 210 - rotas de veículo e motorista apontam para detalhes reais
+  ---
+  duration_ms: 2.1421
+  type: 'test'
+  ...
+# Subtest: ações destrutivas pedem motivo sem browser prompt
+ok 211 - ações destrutivas pedem motivo sem browser prompt
+  ---
+  duration_ms: 7.3653
+  type: 'test'
+  ...
+# Subtest: equipe usa admin-users e protege o próprio acesso na interface
+ok 212 - equipe usa admin-users e protege o próprio acesso na interface
+  ---
+  duration_ms: 11.9093
+  type: 'test'
+  ...
+# Subtest: pátio usa snapshot server-side e linguagem operacional clara
+ok 213 - pátio usa snapshot server-side e linguagem operacional clara
+  ---
+  duration_ms: 13.3562
+  type: 'test'
+  ...
+# Subtest: listas não possuem o antigo limite silencioso de 200
+ok 214 - listas não possuem o antigo limite silencioso de 200
+  ---
+  duration_ms: 10.7792
+  type: 'test'
+  ...
+# Subtest: builds exigem configuração remota e não usam fallback localhost
+ok 215 - builds exigem configuração remota e não usam fallback localhost
+  ---
+  duration_ms: 3.1033
+  type: 'test'
+  ...
+# Subtest: repositório protege .env e inclui migration de completude
+ok 216 - repositório protege .env e inclui migration de completude
+  ---
+  duration_ms: 1.2349
+  type: 'test'
+  ...
+# Subtest: convite de equipe tem ativação pública de senha sem MFA
+ok 217 - convite de equipe tem ativação pública de senha sem MFA
+  ---
+  duration_ms: 14.9332
+  type: 'test'
+  ...
+# Subtest: v10 detecta backend remoto desatualizado e força refresh do PostgREST
+ok 218 - v10 detecta backend remoto desatualizado e força refresh do PostgREST
+  ---
+  duration_ms: 3.667
+  type: 'test'
+  ...
+# Subtest: Verificador entende JSON, precisão numérica e aspas SQL em valores padrão
+ok 219 - Verificador entende JSON, precisão numérica e aspas SQL em valores padrão
+  ---
+  duration_ms: 1.9708
+  type: 'test'
+  ...
+# Subtest: can() responde por permissão atômica
+ok 220 - can() responde por permissão atômica
+  ---
+  duration_ms: 2.9747
+  type: 'test'
+  ...
+# Subtest: a decisão NÃO vem do nome do papel
+ok 221 - a decisão NÃO vem do nome do papel
+  ---
+  duration_ms: 0.4583
+  type: 'test'
+  ...
+# Subtest: o inverso também: um viewer com permissão extra a recebe
+ok 222 - o inverso também: um viewer com permissão extra a recebe
+  ---
+  duration_ms: 0.3246
+  type: 'test'
+  ...
+# Subtest: controle negado fica desabilitado e explicado, não escondido
+ok 223 - controle negado fica desabilitado e explicado, não escondido
+  ---
+  duration_ms: 0.5281
+  type: 'test'
+  ...
+# Subtest: hideWhenDenied esconde apenas quando pedido explicitamente
+ok 224 - hideWhenDenied esconde apenas quando pedido explicitamente
+  ---
+  duration_ms: 0.4405
+  type: 'test'
+  ...
+# Subtest: permissão concedida limpa o estado negado anterior
+ok 225 - permissão concedida limpa o estado negado anterior
+  ---
+  duration_ms: 0.3232
+  type: 'test'
+  ...
+# Subtest: canAny e canAll
+ok 226 - canAny e canAll
+  ---
+  duration_ms: 0.3317
+  type: 'test'
+  ...
+# Subtest: guardRoute nega sem vínculo ativo, com motivo próprio
+ok 227 - guardRoute nega sem vínculo ativo, com motivo próprio
+  ---
+  duration_ms: 0.2337
+  type: 'test'
+  ...
+# Subtest: guardRoute nega por permissão, informando qual falta
+ok 228 - guardRoute nega por permissão, informando qual falta
+  ---
+  duration_ms: 1.4013
+  type: 'test'
+  ...
+# Subtest: guardRoute distingue "carregando" de "negado"
+ok 229 - guardRoute distingue "carregando" de "negado"
+  ---
+  duration_ms: 0.3494
+  type: 'test'
+  ...
+# Subtest: guardRoute permite rota sem permissão exigida quando há vínculo
+ok 230 - guardRoute permite rota sem permissão exigida quando há vínculo
+  ---
+  duration_ms: 0.1587
+  type: 'test'
+  ...
+# Subtest: settings.manage não existe no vocabulário de permissões
+ok 231 - settings.manage não existe no vocabulário de permissões
+  ---
+  duration_ms: 3.0712
+  type: 'test'
+  ...
+# Subtest: Processador usa binário fixo, sem shell, e retorna apenas resultado validado
+ok 232 - Processador usa binário fixo, sem shell, e retorna apenas resultado validado
+  ---
+  duration_ms: 3.7828
+  type: 'test'
+  ...
+# Subtest: Processador rejeita imagem, área inválida e chamada concorrente
+ok 233 - Processador rejeita imagem, área inválida e chamada concorrente
+  ---
+  duration_ms: 2.1446
+  type: 'test'
+  ...
+# Subtest: Resposta inválida do executável não vira leitura de placa
+ok 234 - Resposta inválida do executável não vira leitura de placa
+  ---
+  duration_ms: 0.5654
+  type: 'test'
+  ...
+# Subtest: viagem pode iniciar sem cadastro de pátio ou passagem inicial
+ok 235 - viagem pode iniciar sem cadastro de pátio ou passagem inicial
+  ---
+  duration_ms: 1.2859
+  type: 'test'
+  ...
+# Subtest: indica como resolver a falta de veículo ou motorista
+ok 236 - indica como resolver a falta de veículo ou motorista
+  ---
+  duration_ms: 0.3318
+  type: 'test'
+  ...
+# Subtest: bloqueios operacionais mostram motivo sem impedir o planejamento
+ok 237 - bloqueios operacionais mostram motivo sem impedir o planejamento
+  ---
+  duration_ms: 0.2642
+  type: 'test'
+  ...
+# Subtest: consulta todas as viagens abertas e distingue concluídas
+ok 238 - consulta todas as viagens abertas e distingue concluídas
+  ---
+  duration_ms: 1.3617
+  type: 'test'
+  ...
+# Subtest: CNH é comparada com o dia da empresa e continua válida no vencimento
+ok 239 - CNH é comparada com o dia da empresa e continua válida no vencimento
+  ---
+  duration_ms: 0.2871
+  type: 'test'
+  ...
+# Subtest: listas mantêm busca, filtros, paginação e ocultação de arquivados
+ok 240 - listas mantêm busca, filtros, paginação e ocultação de arquivados
+  ---
+  duration_ms: 1.9955
+  type: 'test'
+  ...
+# Subtest: navegação mantém grupos, busca global e atalhos
+ok 241 - navegação mantém grupos, busca global e atalhos
+  ---
+  duration_ms: 0.4606
+  type: 'test'
+  ...
+# Subtest: dashboard usa gráficos leves variados e resumo compacto
+ok 242 - dashboard usa gráficos leves variados e resumo compacto
+  ---
+  duration_ms: 0.5006
+  type: 'test'
+  ...
+# Subtest: coleções mantêm resumos e cabeçalho contextual
+ok 243 - coleções mantêm resumos e cabeçalho contextual
+  ---
+  duration_ms: 0.4663
+  type: 'test'
+  ...
+# Subtest: UI evita regressões visuais conhecidas
+ok 244 - UI evita regressões visuais conhecidas
+  ---
+  duration_ms: 0.4325
+  type: 'test'
+  ...
+# Subtest: Electron limita gravações da geometria durante resize
+ok 245 - Electron limita gravações da geometria durante resize
+  ---
+  duration_ms: 0.2409
+  type: 'test'
+  ...
+# Subtest: graficos do desktop nao dependem de donut/SVG vulneravel a artefatos
+ok 246 - graficos do desktop nao dependem de donut/SVG vulneravel a artefatos
+  ---
+  duration_ms: 1.5634
+  type: 'test'
+  ...
+# Subtest: telas de colecao recebem resumo visual
+ok 247 - telas de colecao recebem resumo visual
+  ---
+  duration_ms: 0.6596
+  type: 'test'
+  ...
+# Subtest: page head contextual vale para todas as rotas
+ok 248 - page head contextual vale para todas as rotas
+  ---
+  duration_ms: 0.3716
+  type: 'test'
+  ...
+# Subtest: cards nao usam content-visibility que quebrava elementos animados
+ok 249 - cards nao usam content-visibility que quebrava elementos animados
+  ---
+  duration_ms: 0.3081
+  type: 'test'
+  ...
+# Subtest: cache não reaproveita dados entre usuários no mesmo processo
+ok 250 - cache não reaproveita dados entre usuários no mesmo processo
+  ---
+  duration_ms: 1.647
+  type: 'test'
+  ...
+# Subtest: resposta pendente da sessão anterior não repovoa o cache
+ok 251 - resposta pendente da sessão anterior não repovoa o cache
+  ---
+  duration_ms: 0.4247
+  type: 'test'
+  ...
+# Subtest: invalidação não permite que consulta pendente recoloque dados antigos
+ok 252 - invalidação não permite que consulta pendente recoloque dados antigos
+  ---
+  duration_ms: 0.4052
+  type: 'test'
+  ...
+# Subtest: erro 401 persistente faz uma renovação e uma repetição
+ok 253 - erro 401 persistente faz uma renovação e uma repetição
+  ---
+  duration_ms: 53.8104
+  type: 'test'
+  ...
+# Subtest: repetição após renovar mantém a resposta com cabeçalhos de contagem
+ok 254 - repetição após renovar mantém a resposta com cabeçalhos de contagem
+  ---
+  duration_ms: 2.3023
+  type: 'test'
+  ...
+# Subtest: sessão sem manter conectado não é gravada nem na renovação
+ok 255 - sessão sem manter conectado não é gravada nem na renovação
+  ---
+  duration_ms: 0.7844
+  type: 'test'
+  ...
+# Subtest: renovação atrasada não substitui o usuário que entrou depois
+ok 256 - renovação atrasada não substitui o usuário que entrou depois
+  ---
+  duration_ms: 0.8856
+  type: 'test'
+  ...
+# Subtest: a importação mantém o modelo Excel visível e inclui instruções, exemplos e CSV
+ok 257 - a importação mantém o modelo Excel visível e inclui instruções, exemplos e CSV
+  ---
+  duration_ms: 1.2906
+  type: 'test'
+  ...
+# Subtest: a planilha pode ser arrastada ou escolhida por um botão nativo
+ok 258 - a planilha pode ser arrastada ou escolhida por um botão nativo
+  ---
+  duration_ms: 0.3247
+  type: 'test'
+  ...
+# Subtest: ações de importação nas telas usam variante visual própria
+ok 259 - ações de importação nas telas usam variante visual própria
+  ---
+  duration_ms: 0.7507
+  type: 'test'
+  ...
+# Subtest: conferência exibe prévia, erros e progresso e só oferece importação de linhas pendentes
+ok 260 - conferência exibe prévia, erros e progresso e só oferece importação de linhas pendentes
+  ---
+  duration_ms: 0.3053
+  type: 'test'
+  ...
+# Subtest: dashboard usa modelos variados e não depende de rosca
+ok 261 - dashboard usa modelos variados e não depende de rosca
+  ---
+  duration_ms: 2.0115
+  type: 'test'
+  ...
+# Subtest: dashboard tem resumo compacto das áreas essenciais
+ok 262 - dashboard tem resumo compacto das áreas essenciais
+  ---
+  duration_ms: 0.3173
+  type: 'test'
+  ...
+# Subtest: botões têm contraste reforçado
+ok 263 - botões têm contraste reforçado
+  ---
+  duration_ms: 0.3212
+  type: 'test'
+  ...
+# Subtest: graficos do desktop nao dependem de donut/SVG vulneravel a artefatos
+ok 264 - graficos do desktop nao dependem de donut/SVG vulneravel a artefatos
+  ---
+  duration_ms: 1.648
+  type: 'test'
+  ...
+# Subtest: telas de colecao recebem resumo visual
+ok 265 - telas de colecao recebem resumo visual
+  ---
+  duration_ms: 0.6226
+  type: 'test'
+  ...
+# Subtest: page head contextual vale para todas as rotas
+ok 266 - page head contextual vale para todas as rotas
+  ---
+  duration_ms: 0.3202
+  type: 'test'
+  ...
+# Subtest: cards nao usam content-visibility que quebrava elementos animados
+ok 267 - cards nao usam content-visibility que quebrava elementos animados
+  ---
+  duration_ms: 0.4476
+  type: 'test'
+  ...
+# Subtest: verificador encontra os contratos reorganizados sem conexão ou credenciais
+ok 268 - verificador encontra os contratos reorganizados sem conexão ou credenciais
+  ---
+  duration_ms: 160.7311
+  type: 'test'
+  ...
+# Subtest: validade cadastral continua no mesmo dia no Brasil
+ok 269 - validade cadastral continua no mesmo dia no Brasil
+  ---
+  duration_ms: 1.6428
+  type: 'test'
+  ...
+# Subtest: detecta ponto e vírgula, que é o padrão do Excel em português
+ok 270 - detecta ponto e vírgula, que é o padrão do Excel em português
+  ---
+  duration_ms: 1.4309
+  type: 'test'
+  ...
+# Subtest: detecta vírgula em exportações internacionais
+ok 271 - detecta vírgula em exportações internacionais
+  ---
+  duration_ms: 0.2743
+  type: 'test'
+  ...
+# Subtest: remove o BOM que o Excel escreve no início
+ok 272 - remove o BOM que o Excel escreve no início
+  ---
+  duration_ms: 0.2511
+  type: 'test'
+  ...
+# Subtest: respeita vírgula dentro de aspas
+ok 273 - respeita vírgula dentro de aspas
+  ---
+  duration_ms: 0.1371
+  type: 'test'
+  ...
+# Subtest: cabeçalho é tolerante a acento, caixa e espaços
+ok 274 - cabeçalho é tolerante a acento, caixa e espaços
+  ---
+  duration_ms: 0.1872
+  type: 'test'
+  ...
+# Subtest: numera as linhas como a planilha mostra
+ok 275 - numera as linhas como a planilha mostra
+  ---
+  duration_ms: 0.1106
+  type: 'test'
+  ...
+# Subtest: interpreta decimal com vírgula
+ok 276 - interpreta decimal com vírgula
+  ---
+  duration_ms: 0.231
+  type: 'test'
+  ...
+# Subtest: distingue separador de milhar de separador decimal
+ok 277 - distingue separador de milhar de separador decimal
+  ---
+  duration_ms: 0.1053
+  type: 'test'
+  ...
+# Subtest: devolve null para texto que não é número
+ok 278 - devolve null para texto que não é número
+  ---
+  duration_ms: 0.1069
+  type: 'test'
+  ...
+# Subtest: aceita data brasileira e ISO
+ok 279 - aceita data brasileira e ISO
+  ---
+  duration_ms: 0.374
+  type: 'test'
+  ...
+# Subtest: separa linhas válidas das inválidas sem enviar nada
+ok 280 - separa linhas válidas das inválidas sem enviar nada
+  ---
+  duration_ms: 0.9659
+  type: 'test'
+  ...
+# Subtest: uma linha ruim não derruba as boas
+ok 281 - uma linha ruim não derruba as boas
+  ---
+  duration_ms: 0.2813
+  type: 'test'
+  ...
+# Subtest: abastecimento exige veículo já cadastrado
+ok 282 - abastecimento exige veículo já cadastrado
+  ---
+  duration_ms: 0.7922
+  type: 'test'
+  ...
+# Subtest: o total enviado NÃO é calculado no cliente
+ok 283 - o total enviado NÃO é calculado no cliente
+  ---
+  duration_ms: 0.2843
+  type: 'test'
+  ...
+# Subtest: abastecimento de planilha exige produto e data explícitos e rejeita datas inexistentes
+ok 284 - abastecimento de planilha exige produto e data explícitos e rejeita datas inexistentes
+  ---
+  duration_ms: 1.2538
+  type: 'test'
+  ...
+# Subtest: o modelo tem cabeçalho, exemplo e BOM para o Excel
+ok 285 - o modelo tem cabeçalho, exemplo e BOM para o Excel
+  ---
+  duration_ms: 0.224
+  type: 'test'
+  ...
+# Subtest: o modelo gerado é lido de volta sem erro
+ok 286 - o modelo gerado é lido de volta sem erro
+  ---
+  duration_ms: 0.2814
+  type: 'test'
+  ...
+# Subtest: todos os modelos declaram colunas com exemplo
+ok 287 - todos os modelos declaram colunas com exemplo
+  ---
+  duration_ms: 0.1508
+  type: 'test'
+  ...
+# Subtest: os sete modelos Excel oficiais são lidos e conferidos
+ok 288 - os sete modelos Excel oficiais são lidos e conferidos
+  ---
+  duration_ms: 115.9964
+  type: 'test'
+  ...
+# Subtest: datas numéricas do Excel e datas brasileiras viram data/hora local
+ok 289 - datas numéricas do Excel e datas brasileiras viram data/hora local
+  ---
+  duration_ms: 0.2159
+  type: 'test'
+  ...
+# Subtest: duplicidade dentro da mesma planilha é recusada antes de gravar
+ok 290 - duplicidade dentro da mesma planilha é recusada antes de gravar
+  ---
+  duration_ms: 0.2251
+  type: 'test'
+  ...
+# Subtest: importação da equipe detecta e-mail já vinculado e nunca pede senha em planilha
+ok 291 - importação da equipe detecta e-mail já vinculado e nunca pede senha em planilha
+  ---
+  duration_ms: 0.2331
+  type: 'test'
+  ...
+# Subtest: viagem e manutenção de planilha resolvem referências existentes
+ok 292 - viagem e manutenção de planilha resolvem referências existentes
+  ---
+  duration_ms: 0.2026
+  type: 'test'
+  ...
+# Subtest: o mínimo compartilhado é 12, alinhado ao Auth
+ok 293 - o mínimo compartilhado é 12, alinhado ao Auth
+  ---
+  duration_ms: 1.3425
+  type: 'test'
+  ...
+# Subtest: senha com 11 caracteres é recusada pelo cliente
+ok 294 - senha com 11 caracteres é recusada pelo cliente
+  ---
+  duration_ms: 0.6523
+  type: 'test'
+  ...
+# Subtest: senha com exatamente 12 é aceita
+ok 295 - senha com exatamente 12 é aceita
+  ---
+  duration_ms: 0.5226
+  type: 'test'
+  ...
+# Subtest: senha vazia tem mensagem própria
+ok 296 - senha vazia tem mensagem própria
+  ---
+  duration_ms: 0.2291
+  type: 'test'
+  ...
+# Subtest: senha só de espaços é recusada
+ok 297 - senha só de espaços é recusada
+  ---
+  duration_ms: 0.3157
+  type: 'test'
+  ...
+# Subtest: limite do bcrypt é respeitado
+ok 298 - limite do bcrypt é respeitado
+  ---
+  duration_ms: 0.2946
+  type: 'test'
+  ...
+# Subtest: caractere único repetido é recusado mesmo com 12+
+ok 299 - caractere único repetido é recusado mesmo com 12+
+  ---
+  duration_ms: 0.2062
+  type: 'test'
+  ...
+# Subtest: confirmação divergente é apontada no campo certo
+ok 300 - confirmação divergente é apontada no campo certo
+  ---
+  duration_ms: 0.2841
+  type: 'test'
+  ...
+# Subtest: confirmação igual passa
+ok 301 - confirmação igual passa
+  ---
+  duration_ms: 0.1986
+  type: 'test'
+  ...
+# Subtest: não há exigência de maiúscula, número ou símbolo
+ok 302 - não há exigência de maiúscula, número ou símbolo
+  ---
+  duration_ms: 0.2862
+  type: 'test'
+  ...
+# Subtest: força é orientação, não barreira
+ok 303 - força é orientação, não barreira
+  ---
+  duration_ms: 0.3887
+  type: 'test'
+  ...
+# Subtest: normalizeDigits mantém apenas dígitos
+ok 304 - normalizeDigits mantém apenas dígitos
+  ---
+  duration_ms: 1.7463
+  type: 'test'
+  ...
+# Subtest: normalizePlate remove separadores e sobe para caixa alta
+ok 305 - normalizePlate remove separadores e sobe para caixa alta
+  ---
+  duration_ms: 0.3145
+  type: 'test'
+  ...
+# Subtest: normalizeLabel colapsa espaços internos
+ok 306 - normalizeLabel colapsa espaços internos
+  ---
+  duration_ms: 0.223
+  type: 'test'
+  ...
+# Subtest: isValidCnpj aceita CNPJs válidos
+ok 307 - isValidCnpj aceita CNPJs válidos
+  ---
+  duration_ms: 1.3594
+  type: 'test'
+  ...
+# Subtest: isValidCnpj recusa dígito verificador errado
+ok 308 - isValidCnpj recusa dígito verificador errado
+  ---
+  duration_ms: 0.2852
+  type: 'test'
+  ...
+# Subtest: isValidCnpj recusa sequências repetidas
+ok 309 - isValidCnpj recusa sequências repetidas
+  ---
+  duration_ms: 0.1622
+  type: 'test'
+  ...
+# Subtest: isValidCnpj recusa tamanho errado
+ok 310 - isValidCnpj recusa tamanho errado
+  ---
+  duration_ms: 0.1803
+  type: 'test'
+  ...
+# Subtest: isValidCnpj aceita entrada formatada — o banco normaliza no trigger
+ok 311 - isValidCnpj aceita entrada formatada — o banco normaliza no trigger
+  ---
+  duration_ms: 0.1467
+  type: 'test'
+  ...
+# Subtest: formatCnpj só formata para exibição
+ok 312 - formatCnpj só formata para exibição
+  ---
+  duration_ms: 0.2156
+  type: 'test'
+  ...
+# Subtest: isValidPlate aceita formato antigo e Mercosul
+ok 313 - isValidPlate aceita formato antigo e Mercosul
+  ---
+  duration_ms: 0.4696
+  type: 'test'
+  ...
+# Subtest: isValidPlate recusa formatos inválidos
+ok 314 - isValidPlate recusa formatos inválidos
+  ---
+  duration_ms: 0.2152
+  type: 'test'
+  ...
+# Subtest: isValidPlate normaliza antes de validar
+ok 315 - isValidPlate normaliza antes de validar
+  ---
+  duration_ms: 0.1124
+  type: 'test'
+  ...
+# Subtest: isValidEmail segue a mesma regra da check constraint
+ok 316 - isValidEmail segue a mesma regra da check constraint
+  ---
+  duration_ms: 0.3389
+  type: 'test'
+  ...
+# Subtest: isValidPhone exige de 10 a 13 dígitos
+ok 317 - isValidPhone exige de 10 a 13 dígitos
+  ---
+  duration_ms: 0.1048
+  type: 'test'
+  ...
+# Subtest: validarEtapa1Empresa exige razão social, nome fantasia e CNPJ
+ok 318 - validarEtapa1Empresa exige razão social, nome fantasia e CNPJ
+  ---
+  duration_ms: 0.2796
+  type: 'test'
+  ...
+# Subtest: validarEtapa1Empresa aponta CNPJ inválido separadamente de CNPJ ausente
+ok 319 - validarEtapa1Empresa aponta CNPJ inválido separadamente de CNPJ ausente
+  ---
+  duration_ms: 0.2856
+  type: 'test'
+  ...
+# Subtest: validarEtapa1Empresa passa com dados corretos
+ok 320 - validarEtapa1Empresa passa com dados corretos
+  ---
+  duration_ms: 0.1189
+  type: 'test'
+  ...
+# Subtest: validarEtapaPrimeiroAdministrador valida os dados pessoais; a senha é validada separadamente
+ok 321 - validarEtapaPrimeiroAdministrador valida os dados pessoais; a senha é validada separadamente
+  ---
+  duration_ms: 0.1739
+  type: 'test'
+  ...
+# Subtest: validarMovimentacao exige apenas veículo e local
+ok 322 - validarMovimentacao exige apenas veículo e local
+  ---
+  duration_ms: 0.1444
+  type: 'test'
+  ...
+# Subtest: validarMovimentacao não valida data/hora, tipo nem viagem
+ok 323 - validarMovimentacao não valida data/hora, tipo nem viagem
+  ---
+  duration_ms: 0.8307
+  type: 'test'
+  ...
+# Subtest: computeFuelingTotal arredonda em 2 casas como a check constraint
+ok 324 - computeFuelingTotal arredonda em 2 casas como a check constraint
+  ---
+  duration_ms: 0.1603
+  type: 'test'
+  ...
+# Subtest: computeFuelingTotal arredonda meio-centavo para cima, como o numeric do banco
+ok 325 - computeFuelingTotal arredonda meio-centavo para cima, como o numeric do banco
+  ---
+  duration_ms: 0.0905
+  type: 'test'
+  ...
+# Subtest: computeFuelingTotal é exato em valores realistas de bomba
+ok 326 - computeFuelingTotal é exato em valores realistas de bomba
+  ---
+  duration_ms: 0.0956
+  type: 'test'
+  ...
+# Subtest: validarAbastecimento avisa regressão de odômetro antes de o banco recusar
+ok 327 - validarAbastecimento avisa regressão de odômetro antes de o banco recusar
+  ---
+  duration_ms: 0.1879
+  type: 'test'
+  ...
+# Subtest: validarAbastecimento passa com leitura crescente
+ok 328 - validarAbastecimento passa com leitura crescente
+  ---
+  duration_ms: 0.086
+  type: 'test'
+  ...
+# Subtest: validarViagem exige fim previsto posterior ao início
+ok 329 - validarViagem exige fim previsto posterior ao início
+  ---
+  duration_ms: 0.157
+  type: 'test'
+  ...
+# Subtest: validarConclusaoViagem exige km final >= km inicial
+ok 330 - validarConclusaoViagem exige km final >= km inicial
+  ---
+  duration_ms: 0.135
+  type: 'test'
+  ...
+# Subtest: validarAjusteOdometro exige justificativa
+ok 331 - validarAjusteOdometro exige justificativa
+  ---
+  duration_ms: 0.1413
+  type: 'test'
+  ...
+# Subtest: correção exige apontar o registro corrigido
+ok 332 - correção exige apontar o registro corrigido
+  ---
+  duration_ms: 0.098
+  type: 'test'
+  ...
+# Subtest: correção pode ter leitura menor que o topo do ledger
+ok 333 - correção pode ter leitura menor que o topo do ledger
+  ---
+  duration_ms: 0.0954
+  type: 'test'
+  ...
+# Subtest: validarIntervaloDatas bloqueia intervalo invertido
+ok 334 - validarIntervaloDatas bloqueia intervalo invertido
+  ---
+  duration_ms: 0.1113
+  type: 'test'
+  ...
+# Subtest: nomeConfirmacaoConfere ignora espaçamento e caixa, mas não conteúdo
+ok 335 - nomeConfirmacaoConfere ignora espaçamento e caixa, mas não conteúdo
+  ---
+  duration_ms: 0.1528
+  type: 'test'
+  ...
+# Subtest: newIdempotencyKey respeita o tamanho aceito pelo banco (8..200)
+ok 336 - newIdempotencyKey respeita o tamanho aceito pelo banco (8..200)
+  ---
+  duration_ms: 3.6949
+  type: 'test'
+  ...
+1..336
+# tests 336
+# suites 0
+# pass 336
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1403.3208
+
+test:contracts
+test:contracts — Desktop ↔ banco
+
+  funções públicas nas migrations: 92
+  tabelas/views nas migrations:    24
+  chamadas rpc() no cliente:       56
+  selects no cliente:              19
+  relatórios no catálogo:          5
+
+test:contracts  PASS — todo contrato do cliente existe no banco
+
+test:config
+  OK    redirect_allowlist  — 8 destino(s) declarado(s)
+  OK    invite_base_url_na_allowlist  — http://localhost:5174 coberto
+  OK    password_policy_alinhada  — 12 caracteres nos dois lados
+  OK    tela_usa_constante  — a tela lê a constante compartilhada
+  OK    edge_function_declarada  — platform-admin presente no config.toml
+  OK    edge_function_verify_jwt  — verify_jwt = true
+  OK    funcoes_chamadas_declaradas  — platform-admin, admin-users
+  OK    verify_jwt:platform-admin  — verify_jwt = true
+  OK    verify_jwt:admin-users  — verify_jwt = true
+  OK    camera_config:camera-intake  — verify_jwt = false
+  OK    camera_config:camera-maintenance  — verify_jwt = true
+
+test:config  PASS — 11/11
+
+verify:no-cdn
+verify:no-cdn  PASS
+  arquivos de produto varridos: 431
+  nenhuma origem remota em script, estilo, fonte ou imagem
+
+verify:boundaries
+verify:boundaries  PASS
+  ZERO_CDN                 OK
+  NO_PROTOTYPE_ARTIFACTS   OK
+  ADMIN_NOT_IN_ELECTRON    OK
+  arquivos varridos: 5735
+
+verify:electron
+  OK    CONTEXT_ISOLATION              contextIsolation habilitado
+  OK    NO_NODE_INTEGRATION            nodeIntegration desabilitado
+  OK    NO_NODE_IN_WORKER              nodeIntegrationInWorker desabilitado
+  OK    NO_NODE_IN_SUBFRAMES           nodeIntegrationInSubFrames desabilitado
+  OK    SANDBOX                        sandbox habilitado
+  OK    WEB_SECURITY                   webSecurity habilitado
+  OK    NO_INSECURE_CONTENT            conteúdo inseguro bloqueado
+  OK    NO_EXPERIMENTAL                recursos experimentais desligados
+  OK    CSP_PRESENT                    CSP aplicada por cabeçalho
+  OK    CSP_NO_UNSAFE_INLINE_SCRIPT    script-src sem 'unsafe-inline'
+  OK    CSP_NO_UNSAFE_EVAL             nenhum 'unsafe-eval'
+  OK    CSP_SCRIPT_SELF_ONLY           script-src 'self' sem origem remota
+  OK    CSP_OBJECT_NONE                object-src 'none'
+  OK    CSP_FRAME_ANCESTORS_NONE       frame-ancestors 'none'
+  OK    CSP_BASE_URI_NONE              base-uri 'none'
+  OK    BLOCK_NAVIGATION               navegação externa bloqueada
+  OK    WINDOW_OPEN_DENIED             abertura de janela negada
+  OK    BLOCK_WEBVIEW                  webview bloqueada
+  OK    HARDEN_ALL_CONTENTS            travas aplicadas a todo webContents
+  OK    EXTERNAL_SCHEME_ALLOWLIST      openExternal restrito a https e mailto
+  OK    CERT_ERROR_REJECTED            certificado inválido recusado
+  OK    PERMISSIONS_DENIED             permissões de dispositivo negadas por padrão
+  OK    DEVICE_PERMISSION_DENIED       USB, serial e HID negados
+  OK    SANDBOX_PRELOAD_NO_LOCAL_REQUIRE preload sandboxed não importa módulos locais por require
+  OK    IPC_CHANNELS_SYNC              canais IPC do preload estão sincronizados com o processo principal
+  OK    CONTEXT_BRIDGE                 ponte exposta por contextBridge
+  OK    NO_RAW_IPC_EXPOSED             ipcRenderer cru não é exposto
+  OK    FROZEN_API                     objeto exposto congelado
+  OK    NO_ARBITRARY_INVOKE            nenhum invoke genérico com canal parametrizado
+  OK    SESSION_NOT_IN_WEB_STORAGE     sessão não usa localStorage/sessionStorage
+  OK    NO_TOKEN_IN_WEB_STORAGE        nenhum token trafega para armazenamento do navegador
+  OK    SAFE_STORAGE_USED              sessão cifrada por safeStorage no processo principal
+  OK    SAFE_STORAGE_AVAILABILITY_CHECKED disponibilidade do chaveiro é verificada antes de gravar
+  OK    SESSION_IPC_NARROW             ponte de sessão expõe apenas save/load/clear
+  OK    NO_SERVICE_ROLE                nenhuma menção a service_role em código
+  OK    FIXED_IMAGE_PROCESSOR          processamento usa executável fixo, sem shell
+  OK    IMAGE_PROCESSOR_LIMIT          imagem limitada antes de encaminhar ao processo
+  OK    NO_ADMIN_WEB                   Admin Web ausente do Electron
+
+verify:electron  PASS  — 38/38 invariantes
+
+verificar:organizacao
+Organização, comandos, workspaces, imports e 49 migrations originais: PASS

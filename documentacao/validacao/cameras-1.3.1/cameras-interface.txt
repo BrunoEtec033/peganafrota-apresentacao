@@ -1,0 +1,9 @@
+OK Cadastro da câmera com linha e sentidos configuráveis, sem leitor local
+OK Pareamento AI Thinker/MB contém somente Wi-Fi e credencial própria da câmera
+OK Quadro JPEG ao vivo via ponte limitada, com linha e área observada, sem chamada ao CircuitDigest
+OK Revisão da linha sincronizada, perda de comunicação sinalizada, reconexão e botão Parar interrompem os quadros
+OK Foto de calibração exibe linha e sentidos sem consumir OCR
+OK Revisão exige veículo, sentido, imagem conferida e motivo
+OK Descarte conferido não cria movimentação
+OK Pátio separa situação da viagem e passagem física observada; sair da aba interrompe a visualização
+8 jornadas de câmeras aprovadas; zero erros JavaScript.

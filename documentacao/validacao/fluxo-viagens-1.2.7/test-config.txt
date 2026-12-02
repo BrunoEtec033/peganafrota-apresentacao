@@ -1,0 +1,17 @@
+
+> peganafrota@1.2.7 test:config
+> node ferramentas/verificacoes/verificar-configuracao.mjs
+
+  OK    redirect_allowlist  — 8 destino(s) declarado(s)
+  OK    invite_base_url_na_allowlist  — http://localhost:5174 coberto
+  OK    password_policy_alinhada  — 12 caracteres nos dois lados
+  OK    tela_usa_constante  — a tela lê a constante compartilhada
+  OK    edge_function_declarada  — platform-admin presente no config.toml
+  OK    edge_function_verify_jwt  — verify_jwt = true
+  OK    funcoes_chamadas_declaradas  — platform-admin, admin-users
+  OK    verify_jwt:platform-admin  — verify_jwt = true
+  OK    verify_jwt:admin-users  — verify_jwt = true
+  OK    camera_config:camera-intake  — verify_jwt = false
+  OK    camera_config:camera-maintenance  — verify_jwt = true
+
+test:config  PASS — 11/11

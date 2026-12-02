@@ -1,0 +1,10 @@
+(node:25008) ExperimentalWarning: vm.USE_MAIN_CONTEXT_DEFAULT_LOADER is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+OK Visão geral sem filtro de período, sem lançamento manual e menu sem Empresa ou Quilometragem
+OK Pátio reflete saída da viagem automaticamente, sem checkbox, presença inicial ou cadastro manual, com reenvio seguro
+OK Encerrar viagem atualiza a consulta do pátio sem registrar passagens físicas duplicadas
+OK Abastecimento sem Posto ou texto removido mantém tanque cheio, cálculo do total e gravação
+OK Manutenção sem o texto removido mantém os campos e as regras de agendamento
+OK Voltar nos detalhes de veículo e motorista retorna à lista e preserva a busca
+OK Endereços antigos das abas removidas são redirecionados sem tela quebrada
+7 jornadas aprovadas. Zero erros JavaScript e zero chamadas de câmera, preferência de garagem ou lançamento manual de pátio.

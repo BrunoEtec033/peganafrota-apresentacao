@@ -1,0 +1,7 @@
+OK Cadastro da câmera com linha e sentidos configuráveis, sem leitor local
+OK Pareamento AI Thinker/MB contém somente Wi-Fi e credencial própria da câmera
+OK Foto de calibração exibe linha e sentidos sem consumir OCR
+OK Revisão exige veículo, sentido, imagem conferida e motivo
+OK Descarte conferido não cria movimentação
+OK Pátio separa situação da viagem e passagem física observada
+6 jornadas de câmeras aprovadas; zero erros JavaScript.

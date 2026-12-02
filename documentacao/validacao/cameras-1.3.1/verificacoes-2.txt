@@ -1,0 +1,59 @@
+
+test:evolucao:db
+OK Cancelar o planejamento não libera veículo em outra viagem
+OK Motorista ocupado ou com validade vencida não inicia
+OK Interrupção preserva saída e registra o percurso
+OK Planejamento editável com repetição segura
+OK Presença inicial sem passagem inventada e viagem/pátio atômicos
+OK Passagens legítimas rápidas são distintas; repetição é deduplicada
+OK Reenviar o mesmo abastecimento não duplica custo
+OK Retroativo encaixa entre leituras; ciclo inclui parciais
+OK Relatório inclui o dia Até inteiro no fuso da empresa
+OK Substituição e correção preservam originais, com leitura efetiva
+OK Vencimento por km consistente, garantia sem custo e próxima preventiva
+OK Autoteste aceita garantia justificada e detecta custo zero sem justificativa válida
+OK Pausar recorrência preserva serviço atual sem agendar outro
+OK Paginação, pesquisa e linha do tempo incluem histórico autorizado
+OK Retentativa de cadastro em lote preserva a linha já concluída
+OK Mesma placa em empresas distintas não compartilha histórico
+OK Filtro global antecede a paginação e exige autorização da plataforma
+OK Partida define limite e correções da viagem preservam as leituras originais
+OK Odômetro corrigido recalcula preventiva pendente e preserva a revisão iniciada
+OK Preferência de garagem é opcional, persistente e isolada por empresa
+OK Criar e iniciar sem garagem ocupa o veículo e a repetição não duplica a viagem
+OK Motorista ocupado bloqueia a saída sem deixar planejamento solto; encerramento libera recursos
+OK Saída e retorno com garagem são atômicos e não aceitam local de outra empresa
+OK Veículo presente em uma garagem não pode registrar saída de outra
+OK Operador consulta a rotina e somente administrador autorizado altera a preferência
+OK Saída valida quilometragem, horário, acesso e isolamento no servidor
+OK Pátio pelas viagens não inventa presença a partir de cadastros, passagens antigas ou cancelamento de planejamento
+OK Iniciar viagem atualiza a consulta do pátio sem lançamento manual e sem duplicação no reenvio
+OK Encerramento válido atualiza o pátio; falha de validação mantém a viagem em andamento
+OK Planejamento futuro não substitui a última viagem real e interrupção encerra a situação em viagem
+OK Consulta automática do pátio mantém autorização e isolamento por empresa
+31 cenários operacionais aprovados com 67 migrations em PostgreSQL descartável.
+
+test:auditoria:db
+{
+  "migracoes": 67,
+  "mesmoDia": 3,
+  "buscaParcial": 3,
+  "fusoDaExibicao": [
+    "local.last",
+    "local.midnight"
+  ],
+  "buscaAntesDaPaginacao": 1,
+  "listaAdministradoresPorEmail": 1,
+  "acessoProtegido": true
+}
+
+test:provisionamento:db
+OK Busca direta de identidade normaliza e-mail, detecta ambiguidade e só permite service_role
+E-mail existente deixa zero empresa, revisão permite prosseguir e replay preserva um vínculo.
+Falha no vínculo reverte a empresa e a retentativa usa a identidade da operação.
+Dois pedidos concorrentes para o CNPJ mantêm uma empresa, sem expor o primeiro usuário à exclusão.
+Provisionamento aprovado com 67 migrations em PostgreSQL descartável.
+
+test:exclusoes:db
+PASSOU revogação com autoria preservada, edição de viagem, conta exclusiva e último administrador
+PASSOU purge com odômetro original, corrigido e anulado, duplicatas de placa e isolamento (67 migrations)

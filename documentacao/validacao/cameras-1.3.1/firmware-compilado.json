@@ -1,0 +1,13 @@
+{
+  "compilacaoConfirmada": true,
+  "processador": "ESP32 classico AI Thinker CAM MB",
+  "fqbn": "esp32:esp32:esp32cam:PartitionScheme=huge_app",
+  "flashBytes": 4194304,
+  "enderecoGravacao": "0x0",
+  "sha256": "d7b7cb48ca76efc67b8250b156cdab359589c4e0a3c9242aacdd9ce5904a5832",
+  "cabecalhosCompiladosConferem": true,
+  "usoProgramaBytes": 1304079,
+  "usoProgramaMaximoBytes": 3145728,
+  "variaveisGlobaisBytes": 66496,
+  "homologacaoFisica": false
+}

@@ -1,0 +1,13 @@
+{
+  "name": "@peganafrota/company-desktop",
+  "version": "1.3.1",
+  "private": true,
+  "type": "module",
+  "main": "sistema/abrir-janela.cjs",
+  "dependencies": {
+    "@peganafrota/contracts": "1.0.0",
+    "@peganafrota/validation": "1.0.0",
+    "electron": "^43.2.0",
+    "serialport": "^13.0.0"
+  }
+}

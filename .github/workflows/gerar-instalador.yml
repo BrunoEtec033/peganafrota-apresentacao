@@ -1,0 +1,32 @@
+name: Gerar instalador Windows
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  instalador:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run testar
+      - run: npm run test:evolucao:db
+      - run: npm run test:auditoria:db
+      - run: npm run test:provisionamento:db
+      - run: npm run test:exclusoes:db
+      - run: npm run test:camera:db
+      - run: npm run test:camera:line
+      - run: npm run test:camera:edge
+      - run: npm run test:camera:cloud
+      - run: npm run gerar:instalador
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PegaNaFrota-Instalador-Windows
+          path: instaladores/*.exe
+          if-no-files-found: error

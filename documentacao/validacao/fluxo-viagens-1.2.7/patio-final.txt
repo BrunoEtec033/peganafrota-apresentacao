@@ -1,0 +1,6 @@
+(node:32524) ExperimentalWarning: vm.USE_MAIN_CONTEXT_DEFAULT_LOADER is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+PASSOU Pátio light a 1440px: cinco colunas e quatro números alinhados.
+PASSOU Pátio light a 1024px: cinco colunas e quatro números alinhados.
+PASSOU Pátio dark a 1440px: cinco colunas e quatro números alinhados.
+PASSOU Pátio dark a 1024px: cinco colunas e quatro números alinhados.
